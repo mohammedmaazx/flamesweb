@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FLAMES: Midnight Destiny Oracle</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-sky">
+
+    <button class="btn-sidebar-toggle" id="sidebarToggle">📖 How It Works</button>
+
+    <div class="sidebar-panel hidden-sidebar" id="sidebarPanel">
+        <div class="sidebar-header">
+            <h3>Oracle Guide</h3>
+            <button class="btn-close" id="sidebarClose">✕</button>
+        </div>
+        <div class="sidebar-steps">
+            <div class="step-item">
+                <div class="step-num num-pink">1</div>
+                <div>
+                    <h4>Input Names</h4>
+                    <p>Enter your full name and your partner's full name into the calculation fields.</p>
+                </div>
+            </div>
+            <div class="step-item">
+                <div class="step-num num-blue">2</div>
+                <div>
+                    <h4>Striking Matches</h4>
+                    <p>The core algorithm cancels out all common letters shared between both names.</p>
+                </div>
+            </div>
+            <div class="step-item">
+                <div class="step-num num-purple">3</div>
+                <div>
+                    <h4>Reveal Destiny</h4>
+                    <p>The total remaining letter count cycles through F-L-A-M-E-S to predict your bond.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="stars-container">
+        <div class="star"></div>
+        <div class="star"></div>
+        <div class="star"></div>
+        <div class="star"></div>
+        <div class="star"></div>
+        <div class="star"></div>
+        <div class="star"></div>
+        <div class="star"></div>
+        <div class="star"></div>
+        <div class="star"></div>
+    </div>
+
+    <div class="clouds-container">
+        <div class="cloud cloud-1"></div>
+        <div class="cloud cloud-2"></div>
+        <div class="cloud cloud-3"></div>
+    </div>
+
+    <div class="background-pillars-layer" id="pillarsContainer">
+        <div class="glass-pillar" data-letter="F"><span>F</span></div>
+        <div class="glass-pillar" data-letter="L"><span>L</span></div>
+        <div class="glass-pillar" data-letter="A"><span>A</span></div>
+        <div class="glass-pillar" data-letter="M"><span>M</span></div>
+        <div class="glass-pillar" data-letter="E"><span>E</span></div>
+        <div class="glass-pillar" data-letter="S"><span>S</span></div>
+    </div>
+
+    <main class="foreground-content">
+        <header class="app-header">
+            <h1>Welcome to <span class="gradient-text">FLAMES Destiny</span></h1>
+            <p>Step inside the ultimate relationship oracle. Discover your cosmic alignment under the twinkling stars.</p>
+        </header>
+
+        <section class="calculator-card">
+            
+            <div id="calculatorFormState">
+                <h2>🔮 DESTINY CALCULATOR 🔮</h2>
+                <p class="subtitle">Enter two names to reveal your animated future.</p>
+                
+                <div class="form-container">
+                    <input type="text" id="yourNameInput" class="input-field" placeholder="Your Name" autocomplete="off">
+                    <div class="heart-divider">✨ & ✨</div>
+                    <input type="text" id="theirNameInput" class="input-field" placeholder="Their Name" autocomplete="off">
+                    <button type="button" id="btnSubmit" class="btn-submit">Reveal Our Destiny ✨</button>
+                </div>
+            </div>
+
+            <div id="calculatorResultState" class="result-container hidden">
+                <div class="video-theater">
+                    <video id="resultVideo" src="" autoplay loop muted playsinline></video>
+                </div>
+                
+                <div class="text-details">
+                    <span class="status-tag">Cosmic Alignment Result</span>
+                    <h3 id="resultTitle" class="glow-love">FRIENDSHIP</h3>
+                    <p id="resultDescription">The stars indicate a foundational bond engineered to stand the test of time.</p>
+                </div>
+
+                <button type="button" id="btnReset" class="btn-reset">Calculate Another Destiny</button>
+            </div>
+
+            <footer class="disclaimer">
+                ⚠️ Just for laughs! This simulator is powered by nostalgia and magic. Keep it fun!
+            </footer>
+        </section>
+
+        <section class="gallery-section">
+            <div class="gallery-header">
+                <h2>Explore the Realms of Destiny</h2>
+                <p>Preview the visual prophecies waiting to be unlocked.</p>
+            </div>
+            
+            <div class="gallery-grid">
+                <div class="gallery-card">
+                    <h3 class="title-friendship">F — Friendship</h3>
+                    <video class="gallery-video" src="resources/friendship.mp4" loop muted autoplay playsinline></video>
+                    <p>A pure, unbroken connection anchored on loyalty, shared laughter, and lifelong trust.</p>
+                </div>
+                <div class="gallery-card">
+                    <h3 class="title-love">L — Love</h3>
+                    <video class="gallery-video" src="resources/love.mp4" loop muted autoplay playsinline></video>
+                    <p>An electric spark that transforms deep affection into an incredible romantic journey.</p>
+                </div>
+                <div class="gallery-card">
+                    <h3 class="title-affection">A — Affection</h3>
+                    <video class="gallery-video" src="resources/affection.mp4" loop muted autoplay playsinline></video>
+                    <p>A warm, magnetic pull filled with genuine fondness, sweet care, and constant smiles.</p>
+                </div>
+                <div class="gallery-card">
+                    <h3 class="title-marriage">M — Marriage</h3>
+                    <video class="gallery-video" src="resources/marriage.mp4" loop muted autoplay playsinline></video>
+                    <p>Two lives beautifully converging into a permanent, legal partnership built to conquer all odds.</p>
+                </div>
+                <div class="gallery-card">
+                    <h3 class="title-enemy">E — Enemy</h3>
+                    <video class="gallery-video" src="resources/enemy.mp4" loop muted autoplay playsinline></video>
+                    <p>A chaotic clash of rivaling wills, fierce competitions, and dramatic showdowns.</p>
+                </div>
+                <div class="gallery-card">
+                    <h3 class="title-sibling">S — Sibling</h3>
+                    <video class="gallery-video" src="resources/sibling.mp4" loop muted autoplay playsinline></video>
+                    <p>An unmistakable connection filled with protective instincts, endless teasing, and deep-rooted family ties.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
